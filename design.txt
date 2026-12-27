@@ -1,0 +1,31 @@
+Assuming you mean a **note-taking website** design, here is a ready-to-use prompt idea, what the app can store, and some cute design directions to give it personality.
+
+### The Prompt Idea
+
+You can paste this directly into an AI coding tool or use it as a design brief:
+
+> "Design a cozy, aesthetic note-taking web app called **PocketNote**. It should feature a clean dashboard with a sidebar for folders, a main canvas with draggable sticky-note cards and rich-text pages, and a quick-capture button. Use a soft pastel color palette, rounded corners, subtle paper-grain textures, and playful micro-interactions (like a gentle pop when checking off a to-do)."
+
+---
+
+### What It Can Store
+
+Beyond plain text, a great note app lets you keep everything in one cozy corner:
+
+* **Quick Thoughts & Sticky Notes:** Short reminders, shower thoughts, and daily affirmations.
+* **To-Do Lists & Habit Trackers:** Interactive checkboxes with small celebratory animations.
+* **Mood & Daily Journal:** A spot to drop a daily emoji, a sentence about your day, or a gratitude list.
+* **Bookmarks & Media:** Saved links, book/movie watchlists, and pasted image snippets or doodles.
+* **Voice Memos & Recipes:** Quick audio notes or structured cards with ingredient checklists.
+
+---
+
+### Cute Design Ideas
+
+
+
+
+* **Pastel "Desk" Palette:** Skip harsh pure white and black. Use warm cream (`#FDFBF7`) for the background, charcoal (`#3D3B38`) for text, and soft **matcha green, butter yellow, dusty pink, and baby blue** for note tags and folders.
+* **Friendly Typography:** Pair a rounded sans-serif font (like *Quicksand* or *Nunito*) for clean UI buttons with a cozy handwriting font (like *Caveat* or *Patrick Hand*) for sticky note titles.
+* **Micro-Delights & Mascot:** Add a tiny minimalist mascot (like a sleepy cat, a sprouting plant, or a smiling cloud) in the corner of the sidebar that changes expression based on the time of day, or shows a gentle confetti burst when a checklist is completed.
+* **Chunky, Soft Shapes:** Use generous border radii (`16px–24px`), soft diffused shadows instead of harsh borders, and slightly tilted sticky notes on the main board for an organic, lived-in feel.
